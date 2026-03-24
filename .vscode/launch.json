@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Odoo 16 Debug",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/odoo16/odoo-bin",
+            "args": [
+                "--config=${workspaceFolder}/odoo16.conf",
+                // "--dev=reload"
+               
+                
+            ],
+            "python": "/home/transines/Documents/odoo/odoo16/odoo16-venv/bin/python3.12",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true,
+            "console": "integratedTerminal"
+        }
+    ]
+}

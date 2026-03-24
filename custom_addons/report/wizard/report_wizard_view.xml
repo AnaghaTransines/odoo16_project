@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_pdfreport_wizard_form" model="ir.ui.view">
+        <field name="name">pdfreport.wizard.form</field>
+        <field name="model">pdfreport.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Pdf Report">
+                <group>
+                    <field name="from_date"/>
+                    <field name="to_date" />
+                </group>
+
+                 <footer>
+                    <button name="action_print_report" string="Print" type="object" class="btn-primary"/>
+                </footer>
+
+            </form>
+        
+        </field>
+    </record>
+
+
+     <!-- wizard -->
+    <record id="action_print_report" model="ir.actions.act_window">
+        <field name="name">Pdf Report</field>
+        <field name="res_model">pdfreport.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="report_menu"
+        name="Pdf Report"
+        parent="report_menu_root"
+        action="action_report"/>
+
+</odoo>

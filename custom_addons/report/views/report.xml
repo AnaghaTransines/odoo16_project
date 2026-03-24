@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+
+
+    <menuitem id="report_menu_root" name="Report"/>
+
+        <record id="action_report" model="ir.actions.act_window">
+            <field name="name">Report</field>
+            <field name="res_model">report.wizard</field>
+        </record>
+
+</odoo>
